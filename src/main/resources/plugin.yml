@@ -1,0 +1,14 @@
+name: 2027Animation
+version: 1.1.0
+main: com.royalmc.animation.Animation2027
+api-version: '1.21'
+author: RoyalMC
+description: Evento cinematografico de Ano Novo para todos os jogadores.
+commands:
+  '2027':
+    description: Inicia o espetaculo de Ano Novo para todos os jogadores.
+    usage: /2027 [stop|reload]
+permissions:
+  2027animation.admin:
+    description: Permite controlar o evento 2027.
+    default: op
